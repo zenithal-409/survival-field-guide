@@ -4,12 +4,12 @@
 
 **A survival reference built to work when nothing else does.**
 
-[![Live site](https://img.shields.io/badge/live-site-2ea44f?logo=githubpages&logoColor=white)](https://adineo-cmd.github.io/survival-field-guide/)
+[![Live site](https://img.shields.io/badge/live-site-2ea44f?logo=githubpages&logoColor=white)](https://zenithal-409.github.io/survival-field-guide/)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white) ![Static site](https://img.shields.io/badge/static-site-2ea44f) ![GitHub Actions](https://img.shields.io/badge/Actions-2088FF?logo=githubactions&logoColor=white)
 
-[![Stars](https://img.shields.io/github/stars/adineo-cmd/survival-field-guide?style=flat&logo=github&label=stars)](https://github.com/adineo-cmd/survival-field-guide/stargazers) [![Last commit](https://img.shields.io/github/last-commit/adineo-cmd/survival-field-guide?style=flat)](https://github.com/adineo-cmd/survival-field-guide/commits)
+[![Stars](https://img.shields.io/github/stars/zenithal-409/survival-field-guide?style=flat&logo=github&label=stars)](https://github.com/zenithal-409/survival-field-guide/stargazers) [![Last commit](https://img.shields.io/github/last-commit/zenithal-409/survival-field-guide?style=flat)](https://github.com/zenithal-409/survival-field-guide/commits)
 
-[Live site](https://adineo-cmd.github.io/survival-field-guide/) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Features](#features)
+[Live site](https://zenithal-409.github.io/survival-field-guide/) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Features](#features)
 
 </div>
 
@@ -78,7 +78,7 @@ tools/         content build helpers
 Every push to `main` builds the site and deploys it to GitHub Pages
 through `.github/workflows/deploy.yml`:
 
-**https://adineo-cmd.github.io/survival-field-guide/**
+**https://zenithal-409.github.io/survival-field-guide/**
 
 The output is fully static — no server, no database, no runtime environment
 variables.
