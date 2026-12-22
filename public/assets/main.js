@@ -60,7 +60,7 @@ if(cv&&!reduced){
   let W,H,ps=[];
   const N=()=>innerWidth<700?28:64;
   function size(){W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight}
-  function spawn(y){return{x:Math.random()*W,y:y!==undefined?y:H+10,r:.6+Math.random()*1.9,s:.2+Math.random()*.7,w:Math.random()*6.28,a:.12+Math.random()*.45,c:Math.random()<.25?'#ffc27a':'#f07d33'}}
+  function spawn(y){return{x:Math.random()*W,y:y!==undefined?y:H+10,r:.6+Math.random()*1.9,s:.2+Math.random()*.7,w:Math.random()*6.28,a:.12+Math.random()*.45,c:Math.random()<.25?'#cdcdcd':'#9c9c9c'}}
   size();addEventListener('resize',size);
   for(let i=0;i<N();i++)ps.push(spawn(Math.random()*H));
   (function loop(){

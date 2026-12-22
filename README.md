@@ -1,90 +1,28 @@
-<div align="center">
-
 # Survival Field Guide
 
-**A survival reference built to work when nothing else does.**
+A practical field reference for the situations where you cannot rely on a signal, a map server or a charged phone.
 
-[![Live site](https://img.shields.io/badge/live-site-2ea44f?logo=githubpages&logoColor=white)](https://zenithal-409.github.io/survival-field-guide/)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white) ![Static site](https://img.shields.io/badge/static-site-2ea44f) ![GitHub Actions](https://img.shields.io/badge/Actions-2088FF?logo=githubactions&logoColor=white)
+It covers the Rule of Threes, shelter, water, fire, first aid, navigation, signaling, bushcraft, cold weather, food, edible and medicinal plants, knots, gear, and a self-quiz for checking what you remember. The pages are plain and direct, and the whole guide can be saved to a device to work offline.
 
-[![Stars](https://img.shields.io/github/stars/zenithal-409/survival-field-guide?style=flat&logo=github&label=stars)](https://github.com/zenithal-409/survival-field-guide/stargazers) [![Last commit](https://img.shields.io/github/last-commit/zenithal-409/survival-field-guide?style=flat)](https://github.com/zenithal-409/survival-field-guide/commits)
+Live at **https://zenithal-409.github.io/survival-field-guide/**
 
-[Live site](https://zenithal-409.github.io/survival-field-guide/) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Features](#features)
+## What is inside
 
-</div>
+- A starting page that puts the Rule of Threes and the first priorities up front.
+- Separate pages for shelter, water, fire, first aid and signaling.
+- Navigation without a compass, bushcraft basics and cold-weather care.
+- Food, plants, knots and gear references.
+- A self-quiz so you can test recall before you need it.
 
----
+## A note on what this is
 
-A multi-page field guide covering the Rule of Threes, shelter, water, fire,
-first aid, navigation, signaling, bushcraft, cold weather, food, plants,
-knots, gear and a self-quiz.
+This is general reference material, not a replacement for proper training or local emergency advice. In a real emergency, contact the local emergency services as soon as you can.
 
-Pure static, no external requests and no tracking. Save it to a device and it
-keeps working offline.
-
-## Features
-
-| | Feature | What it does |
-| --- | --- | --- |
-| 3️⃣ | **Rule of Threes** | The priority order that decides what to do first. |
-| 🔥 | **Core survival** | Shelter, water, fire, first aid and signaling, each on its own page. |
-| 🧭 | **Navigation and bushcraft** | Without a phone, a signal or a map server. |
-| ❓ | **Self-quiz** | Checks recall before you need it in the field. |
-
-## How it works
-
-The content is authored as plain HTML and wrapped by Astro:
-
-1. `src/raw/*.html` holds the editable pages.
-2. `src/pages/*.astro` wraps each one in the shared field-guide layout.
-3. `tools/` builds the combined offline-friendly output.
-4. The build has no external requests, so the deployed site is self-contained.
-
-```mermaid
-flowchart LR
-  A[src/raw/*.html] --> B[Astro wrappers]
-  C[public/assets] --> B
-  B --> D[static build]
-  D --> E[offline copy]
-```
-
-## Quick start
-
-**Install and run**
+## Running it yourself
 
 ```bash
 npm install
 npm run dev
 ```
 
-**Production build**
-
-```bash
-npm run build
-npm run preview
-```
-
-## Project structure
-
-```text
-src/raw/       editable HTML pages
-src/pages/     Astro wrappers and routes
-public/assets/ styles, fonts and static assets
-tools/         content build helpers
-```
-
-## Deployment
-
-Every push to `main` builds the site and deploys it to GitHub Pages
-through `.github/workflows/deploy.yml`:
-
-**https://zenithal-409.github.io/survival-field-guide/**
-
-The output is fully static — no server, no database, no runtime environment
-variables.
-
-## Offline use
-
-The site is plain HTML, CSS and JavaScript. After the first load it makes no
-external requests, so saving the deployed pages (or the `dist/` folder) is
-enough to keep the guide with you.
+Run `npm run build` to produce the static site.
